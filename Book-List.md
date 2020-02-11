@@ -5,4 +5,4 @@
 - `.amazon`
     - [テキストリンク](https://affiliate.amazon.co.jp/home/textlink/general?ac-ms-src=ac-nav) の「検索結果へのリンク」を取得
 - `.rakuten`
-    - [検索結果](https://search.rakuten.co.jp/search/mall/Keyword/( URL を[基に](https://affiliate.rakuten.co.jp/)作成
+    - [検索結果](https://search.rakuten.co.jp/search/mall/Keyword/) URL を[基に](https://affiliate.rakuten.co.jp/)作成
